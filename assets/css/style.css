@@ -692,18 +692,6 @@ table.clean-table td.date-col {
   margin-bottom: 12px;
 }
 
-.internship-logo-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  transition: transform 0.16s ease, opacity 0.16s ease;
-}
-
-.internship-logo-link:hover {
-  transform: translateY(-2px);
-  text-decoration: none;
-}
-
 .internship-logo {
   width: 44px;
   height: 44px;
