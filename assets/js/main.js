@@ -282,9 +282,34 @@
     }
   }
 
+  function initVisitorSync() {
+    const pvEl = document.getElementById("busuanzi_value_site_pv");
+    const uvEl = document.getElementById("busuanzi_value_site_uv");
+    const mobileStats = document.getElementById("visitor-stats-mobile");
+    if (!pvEl || !uvEl || !mobileStats || !("MutationObserver" in window)) return;
+
+    function syncMobile() {
+      const pv = pvEl.textContent.trim();
+      const uv = uvEl.textContent.trim();
+      if (pv) {
+        mobileStats.style.display = "block";
+        mobileStats.innerHTML =
+          '<i class="far fa-eye" aria-hidden="true"></i>' +
+          '<span class="stat-num">' + escapeHtml(pv) + "</span> visits" +
+          (uv ? '<span class="stat-sep">&middot;</span><span class="stat-num">' + escapeHtml(uv) + "</span> visitors" : "");
+      }
+    }
+
+    const observer = new MutationObserver(syncMobile);
+    observer.observe(pvEl, { childList: true, characterData: true, subtree: true });
+    observer.observe(uvEl, { childList: true, characterData: true, subtree: true });
+    syncMobile();
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     initEmailCopy();
     initPublications();
     initLightbox();
+    initVisitorSync();
   });
 })();
