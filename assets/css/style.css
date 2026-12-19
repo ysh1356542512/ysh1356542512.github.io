@@ -198,6 +198,29 @@ img {
   margin: 0;
 }
 
+.visitor-stats {
+  margin-bottom: 6px !important;
+  font-size: 11.5px;
+  color: #777777;
+}
+
+.visitor-stats i {
+  margin-right: 4px;
+  font-size: 11px;
+  color: #888888;
+}
+
+.visitor-stats .stat-num {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: #555555;
+}
+
+.visitor-stats .stat-sep {
+  margin: 0 5px;
+  color: #bbbbbb;
+}
+
 /* Right Main Content Column */
 .content {
   min-width: 0;
