@@ -124,16 +124,33 @@ img {
   background-color: #fafafa;
 }
 
-.subtitle {
+.subtitle-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
   margin: 0 0 16px;
   font-size: 14px;
   color: #595959;
   line-height: 1.5;
 }
 
+.inline-logos {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.inline-logo {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  display: block;
+}
+
 .profile-links {
   list-style: none;
-  margin: 0 0 16px;
+  margin: 0 0 24px;
   padding: 0;
 }
 
@@ -169,23 +186,6 @@ img {
 
 .copy-hint.copied {
   color: #15803d;
-}
-
-.sidebar-logos {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  width: 196px;
-  padding-top: 14px;
-  border-top: 1px solid #ececec;
-  margin-bottom: 24px;
-}
-
-.sidebar-logo {
-  width: 32px;
-  height: 32px;
-  object-fit: contain;
-  display: block;
 }
 
 .sidebar-footer {
@@ -733,10 +733,6 @@ table.clean-table td.date-col {
   .avatar {
     width: 150px;
     height: 150px;
-  }
-
-  .sidebar-logos {
-    margin-bottom: 4px;
   }
 
   .sidebar-footer {
