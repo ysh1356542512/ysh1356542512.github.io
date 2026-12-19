@@ -124,34 +124,31 @@ img {
   background-color: #fafafa;
 }
 
-.subtitle-row {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
+.subtitle {
   margin: 0 0 16px;
   font-size: 14px;
   color: #595959;
   line-height: 1.5;
 }
 
-.inline-logos {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-}
-
-.inline-logo {
-  width: 20px;
-  height: 20px;
-  object-fit: contain;
-  display: block;
-}
-
 .profile-links {
   list-style: none;
-  margin: 0 0 24px;
+  margin: 0 0 10px;
   padding: 0;
+}
+
+.sidebar-logos {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 24px;
+}
+
+.sidebar-logo {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  display: block;
 }
 
 .profile-links li {
