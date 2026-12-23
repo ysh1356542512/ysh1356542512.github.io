@@ -19,6 +19,7 @@ window.PUBLICATIONS = {
       zoomable: true,
       title: "CroTab: Cross-Rendering Self-Distillation for Robust Table Reasoning",
       venue: "AAAI 2027",
+      highlight: "Oral",
       status: "(Accepted, preprint forthcoming)",
       links: {}
     },
